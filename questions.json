@@ -1,0 +1,88 @@
+{
+  "heading": "G8Surface area of the triangular prism",
+  "topics": [
+    {
+      "heading": "Surface area of the triangular prism",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the lateral surface area for the following triangular prism."],
+    "options": [
+      { "text": "980 cm²" },
+      { "text": "840 cm²" },
+      { "text": "1008 cm²" },
+      { "text": "1020 cm²" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the total surface area for the following triangular prism."],
+    "options": [
+      { "text": "980 cm²" },
+      { "text": "840 cm²" },
+      { "text": "1008 cm²" },
+      { "text": "1020 cm²" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/2.png"
+  },
+  {
+    "questionNo": 3,
+    "question": ["A triangular prism has a height of 12 cm. Its bases are equilateral triangles with a side length of 20 cm.<br> Find its LSA."],
+    "options": [
+      { "text": "720 cm²" },
+      { "text": "750 cm²" },
+      { "text": "780 cm²" },
+      { "text": "760 cm²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": ["Find the total surface area for the following triangular prism.<br><img width='40%' src='./assests/images/question/3.png'><br>Total surface area = ______ cm²"],
+    "input": [""],
+    "answer": ["568"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["Find the lateral surface area for the following triangular prism.<br><img width='40%' src='./assests/images/question/3.png'><br>Lateral surface area = ______ cm²"],
+    "input": [""],
+    "answer": ["520"]
+  },
+  {
+    "questionNo": 6,
+    "question": ["Find the total surface area for the following triangular prism.<br><img width='40%' src='./assests/images/question/4.png'><br>Total surface area = ______ cm²"],
+    "input": [""],
+    "answer": ["244.8"]
+  },
+  {
+    "questionNo": 7,
+    "question": ["Find the lateral surface area for the following triangular prism.<br><img width='40%' src='./assests/images/question/4.png'><br>Lateral surface area = ______ cm²"],
+    "input": [""],
+    "answer": ["216"]
+  },
+  {
+    "questionNo": 8,
+    "question": ["A tent is in the shape of a triangular prism. Its base triangle has sides 6 m, 7 m, 9 m and height 6 m. The tent length is 12 m.<br><img width='40%' src='./assests/images/question/5.png'> <br>The total surface area of the tent = ______ m²."],
+    "input": [""],
+    "answer": ["300"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["A glass showcase is shaped like a triangular prism. Its base triangle is equilateral with side 8 cm and height 6.93 cm. Prism length = 10 cm. <br>The Lateral Surface Area of the showcase = ______ cm²."],
+    "input": [""],
+    "answer": ["240"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["A water tank is in the shape of a triangular prism. Its base triangle has sides 9 cm, 10 cm, 11 cm and height 8 cm. Prism length = 25 cm.<br><img width='40%' src='./assests/images/question/6.png'> <br>The TSA of the tank = ______ cm²."],
+    "input": [""],
+    "answer": ["822"]
+  }
+]
+
+    }
+  ]
+}
